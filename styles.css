@@ -1,0 +1,260 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  font-family: Roboto, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+section {
+  max-width: 1024px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/*------------------ Navigation Bar------------------ */
+
+nav {
+  align-items: center;
+  background: rgb(255, 51, 0);
+  color: white;
+  display: flex;
+  height: 80px;
+  justify-content: space-between;
+  padding: 0px 16px;
+  width: 100%;
+}
+
+.nav__logo {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.nav__link {
+  color: white;
+  font-weight: 700;
+  margin: 0px 4px;
+  text-decoration: none;
+}
+
+.nav__link__button {
+  background: white;
+  border-radius: 9999px;
+  border: none;
+  color: red;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 8px 12px;
+}
+
+/*---------------------- Header -------------------- */
+
+#home {
+  text-align: center;
+  align-items: center;
+  background-image: url(assets/header-image.jpg);
+  background-size: cover;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 50vh;
+  justify-content: center;
+}
+
+.home__title {
+  font-weight: 700;
+  font-size: 60px;
+}
+
+.home__paragraph {
+  max-width: 400px;
+}
+
+.home__button {
+  padding: 8px 12px;
+  border-radius: 9999px;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/*------------------- About Us ------------------- */
+
+#about {
+  padding: 40px 16px;
+  display: flex;
+  gap: 20px;
+}
+
+.about__image {
+  width: 40%;
+  border-radius: 4px;
+}
+
+.about__wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.about__title {
+  font-size: 32px;
+}
+
+.about__button {
+  width: 120px;
+  padding: 12px 0px;
+  border-radius: 9999px;
+  border: none;
+  color: white;
+  background: rgb(255, 60, 0);
+  font-weight: 700;
+}
+
+/*-------------------- Menu -----------------------*/
+
+#menu {
+  padding: 40px 16px;
+  display: flex;
+  gap: 20px;
+}
+
+#menu img {
+  width: 40%;
+  border-radius: 4px;
+}
+
+.menu__wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+}
+
+.menu__title {
+  font-size: 32px;
+}
+
+.menu__button {
+  width: 120px;
+  background: rgb(255, 60, 0);
+  color: white;
+  border-radius: 9999px;
+  border: none;
+  padding: 12px 0px;
+  font-weight: 700;
+}
+
+/*--------------------- Contact -------------------------*/
+
+#contact {
+  padding: 40px 16px;
+}
+
+.contact__title {
+  font-size: 28px;
+  text-align: center;
+}
+
+.contact__form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact__form__input,
+.contact__form__textarea {
+  outline: none;
+  border: 1px solid black;
+}
+
+.contact__form__input {
+  height: 32px;
+  padding: 0px 8px;
+}
+
+.contact__form__textarea {
+  height: 128px;
+  resize: verticaL;
+  padding: 8px;
+}
+
+.contact__form__button {
+  height: 40px;
+  border: none;
+  font-size: 16px;
+  font-weight: 700;
+  background: rgb(255, 60, 0);
+  color: white;
+  transition: 200ms;
+  margin-top: 8px;
+}
+
+.contact__form__button:hover {
+  background: white;
+  color: rgb(255, 51, 0);
+  border: 1px solid rgb(255, 51, 0);
+}
+
+/*--------------------- Footer ---------------*/
+footer {
+  display: flex;
+  justify-content: space-evenly;
+  background: rgb(255, 51, 0);
+  height: 64px;
+  padding: 0 16px;
+}
+
+.footer__link {
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/*-------------------- Media Queries ----------------------*/
+@media screen and (max-width: 768px) {
+  .about__title,
+  .menu__title,
+  .contact__title {
+    font-size: 24px;
+  }
+
+  .about__paragraph, .menu__paragraph{
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+    .nav__link:not(:last-child){
+        display: none;
+    }
+
+    #about, #menu{
+        align-items: center;
+    }
+
+    #about{
+        flex-direction: column;
+    }
+
+
+    #menu{
+        flex-direction: column-reverse;
+    }
+
+    .about__wrapper, .menu__wrapper{
+        align-items: center;
+        text-align: center;
+    }
+
+    .about__image, #menu img {
+        width: 100%;
+    }
+}

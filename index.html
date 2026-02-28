@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css"/>
+  </head>
+  <body>
+    <!-------------------- Navigation Bar ----------------------->
+
+    <nav>
+      <span class="nav__logo">Bob's Burgers</span>
+      <div>
+        <a href="#home" class="nav__link">Home</a>
+        <a href="#about" class="nav__link">About Us</a>
+        <a href="#menu" class="nav__link">Menu</a>
+        <a href="#contact" class="nav__link"
+          ><button class="nav__link__button">Contact</button></a
+        >
+      </div>
+    </nav>
+
+
+    <!----------------------- Header ------------------------->
+
+    <header id="home">
+      <h1 class="home__title">Bob's Burgers</h1>
+      <p class="home__paragraph">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad ducimus,
+        corrupti autem dolores ab earum architecto in delectus dolorum quasi.
+      </p>
+      <button class="home__button">Contact Us</button>
+    </header>
+
+
+    <!---------------------------- Main -------------------------------->
+
+    <main>
+
+      <!-- About -->
+
+      <section id="about">
+        <img class="about__image" src="assets/about-image.png" alt="" />
+        <div class="about__wrapper">
+          <h2 class="about__title">About Us</h2>
+          <p class="about__paragraph">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio soluta
+            magnam eius doloremque mollitia ea ducimus porro dolorem nam, hic
+            fuga placeat. Asperiores beatae, quod ducimus inventore dolores
+            facilis ad.
+          </p>
+          <button class="about__button">Learn More</button>
+        </div>
+      </section>
+
+
+      <!-- Menu -->
+
+      <section id="menu">
+        <div class="menu__wrapper">
+          <h2 class="menu__title">Menu</h2>
+          <p class="menu__paragraph">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos,
+            blanditiis expedita! Aspernatur libero totam consectetur maxime
+            facere optio provident facilis impedit porro ex vitae, at quisquam!
+            Ea, facere sequi! Aut?
+          </p>
+          <button class="menu__button">Learn More</button>
+        </div>
+        <img src="assets/menu-image.png" alt="" />
+      </section>
+
+
+      <!-- Contact -->
+
+      <section id="contact">
+        <h2 class="contact__title">Contact</h2>
+        <form class="contact__form">
+          <label>Name</label>
+          <input type="text" class="contact__form__input" />
+          <label>Email</label>
+          <input type="email" class="contact__form__input" />
+          <label>Message</label>
+          <textarea class="contact__form__textarea"></textarea>
+          <button class="contact__form__button">Send</button>
+        </form>
+      </section>
+    </main>
+
+
+    <!--------------------------- Footer ----------------------------------->
+
+    <footer>
+      <a href="#home" class="footer__link">Home</a>
+      <a href="#about" class="footer__link">About</a>
+      <a href="#menu" class="footer__link">Menu</a>
+      <a href="#contact" class="footer__link">Contact</a>
+    </footer>
+    
+  </body>
+</html>
